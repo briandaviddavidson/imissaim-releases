@@ -1,5 +1,5 @@
 # imissaim-releases
-Public desktop app downloads for I Miss AIM (imissaim.com)
+**Downloads have moved** to [imissaim releases](https://github.com/briandaviddavidson/imissaim/releases). This repository is no longer updated.
 
 ## License
 
